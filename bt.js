@@ -30,3 +30,4 @@ buttons.forEach(function(button) {
         modal.show();
     });
 });
+console.log("Сайт успешно загружен!");
