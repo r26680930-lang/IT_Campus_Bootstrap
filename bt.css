@@ -1,0 +1,95 @@
+
+/* Общие настройки */
+body {
+    background-color: #f5f6fa;
+    font-family: Arial, sans-serif;
+}
+
+/* Верхнее меню */
+.navbar,
+.footer {
+    background-color: #192d46;
+}
+
+/* Главный блок */
+.hero {
+    background-color: #2050d8;
+    padding: 45px 15px;
+}
+
+/* Карточки */
+.event-card {
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Цветные шапки карточек */
+.card-header {
+    height: 85px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+}
+
+.event-icon {
+    font-size: 28px;
+}
+
+/* Цвета карточек */
+.card-blue {
+    background-color: #dce9ff;
+    color: #1765ff;
+}
+
+.card-purple {
+    background-color: #eee6ff;
+    color: #823bff;
+}
+
+.card-green {
+    background-color: #d9fbe5;
+    color: #18733c;
+}
+
+.card-red {
+    background-color: #ffe1e1;
+    color: #d71919;
+}
+
+.card-yellow {
+    background-color: #fff1c2;
+    color: #a84a00;
+}
+
+.card-cyan {
+    background-color: #d1f7fb;
+    color: #24768a;
+}
+
+/* Подвал */
+.footer {
+    padding: 30px 0;
+}
+
+/* Телефоны */
+@media (max-width: 576px) {
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .hero .btn {
+        width: 100%;
+        margin-left: 0 !important;
+        margin-top: 10px;
+    }
+
+    .footer {
+        text-align: center;
+    }
+}
